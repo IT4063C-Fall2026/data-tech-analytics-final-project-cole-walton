@@ -13,10 +13,10 @@ I need to look through my data sources thoroughly.
 | Category          | Score    |
 | ----------------- | -------- |
 | **Setup**         |8 / 10 |
-| **Execution**     | 8 / 20 |
+| **Execution**     | 16 / 20 |
 | **Documentation** | 8 / 10 |
-| **Presentation**  | 8 / 30 |
-| **Total**         | 24 / 70 |
+| **Presentation**  | 30 / 30 |
+| **Total**         | 62 / 70 |
 
 ### Reflection
 <!-- Edit the following section with your reflection -->
