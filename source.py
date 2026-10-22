@@ -1,44 +1,48 @@
 #!/usr/bin/env python
 # coding: utf-8
 
-# # {Project Title}📝
+# Arm Injuries in Baseball📝
 # 
 # ![Banner](./assets/banner.jpeg)
 
 # ## Topic
-# *What problem are you (or your stakeholder) trying to address?*
-# 📝 <!-- Answer Below -->
+# Pitchers place a large amount of stress on their arms, and arm injuries are common in baseball at both amateur and professional levels. This project will use baseball data to examine how workload, pitch characteristics, and rest patterns may relate to arm injuries. The goal is to better understand which measurable factors are most associated with increased injury risk and how data can help coaches, teams, and players make better decisions.
 
 # ## Project Question
-# *What specific question are you seeking to answer with this project?*
-# *This is not the same as the questions you ask to limit the scope of the project.*
-# 📝 <!-- Answer Below -->
+# Which factors such as pitch count, innings pitched, days of rest, fastball velocity, and pitch type usage are most associated with pitchers going on the injured list with arm related injuries?
 
 # ## What would an answer look like?
-# *What is your hypothesized answer to your question?*
-# 📝 <!-- Answer Below -->
+# I expect the results to show that pitchers with heavier workloads and less recovery time are more likely to suffer arm injuries. I also think sudden increases in workload, higher average velocity, and certain pitch usage patterns may be associated with greater injury risk.
 
 # ## Data Sources
-# *What 3 data sources have you identified for this project?*
-# *How are you going to relate these datasets?*
-# 📝 <!-- Answer Below -->
+# --1. Baseball Savant / Statcast
+# --This will help measure workload and pitch characteristics.
+# 
+# --2. MLB Injured List / injury transaction data
+# --This dataset will be used to identify when pitchers were placed on the injured list.
+# 
+# --3. Retrosheet, Baseball Reference, or FanGraphs game logs
+# 
 
 # ## Approach and Analysis
 # *What is your approach to answering your project question?*
 # *How will you use the identified data to answer your project question?*
 # 📝 <!-- Start Discussing the project here; you can add as many code cells as you need -->
 
-# In[1]:
+# In[ ]:
 
 
-# Start your code here
+My approach will be to combine injury data with workload and pitch-performance data in order to look for patterns that may help explain arm injuries.
 
 
 # ## Resources and References
-# *What resources and references have you used for this project?*
-# 📝 <!-- Answer Below -->
+# Baseball Savant  
+# Baseball Reference  
+# FanGraphs  
+# MLB injury reports  
+# Baseball injury research articles
 
-# In[2]:
+# In[1]:
 
 
 # ⚠️ Make sure you run this cell at the end of your notebook before every submission!
