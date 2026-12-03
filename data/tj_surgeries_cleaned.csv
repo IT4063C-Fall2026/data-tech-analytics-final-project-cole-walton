@@ -2536,7 +2536,7 @@ Ryan Costeiu,2022-07-01,LAA,A+,P,R,United States,California,Arkansas,21.0,2024-0
 Jagger Haynes,2021-01-01,SD,HS,P,L,United States,North Carolina,,18.0,2023-04-14,27.367556468172484,695247,sa3020876,,0,0.0,1,2021,1,1,,,,,4/14/2023,,,,,,,,,2021,jaggerhaynes,derived_from_dates,id:695247,False
 Paulshawn Pasqualotto,2021-08-01,MIN,COLL,P,R,United States,Nevada,California Berkeley,20.0,2024-04-07,32.19712525667351,695308,sa3023476,,0,0.0,1,2021,8,1,,,,,,,,,,,,,,2021,paulshawnpasqualotto,derived_from_dates,id:695308,False
 Mo Hanley,2021-04-20,LAA,COLL,P,L,United States,Florida,Adrian,21.0,2023-05-26,25.0,695351,sa3020942,,0,0.0,1,2021,4,20,,,,,5/26/2023,,,,,,,,,2021,mohanley,reported,id:695351,False
-Ryan Slater,2021-01-01,SF,HS,P,R,United States,Florida,Florida,19.0,,,695421,sa3042417,,0,0.0,1,2021,1,1,,,,,4/4/2025,,,,,,,,,2021,ryanslater,unknown,id:695421,False
+Ryan Slater,2021-01-01,SF,HS,P,R,United States,Florida,Florida,19.0,4025-04-04,24050.562628336756,695421,sa3042417,,0,0.0,1,2021,1,1,,,,,4/4/2025,,,,,,,,,2021,ryanslater,derived_from_dates,id:695421,True
 Mason Albright,2026-03-01,COL,AAA,P,L,United States,Florida,,23.0,,,695476,sa3017847,,0,0.0,1,2026,3,1,,,,,,,,,,,,,,2026,masonalbright,unknown,id:695476,False
 Chase Allsup,2026-04-01,BAL,A+,P,R,United States,Alabama,Auburn,23.0,,,695482,sa3025950,,0,0.0,1,2026,4,1,,,,,,,,,,,,,,2026,chaseallsup,unknown,id:695482,False
 Kyle Ayers,2024-01-01,ARI,COLL,P,R,United States,California,"Texas Christian, Houston",21.0,2025-07-02,18.0041067761807,695486,sa3026337,,0,0.0,1,2024,1,1,,,,,7/2/2025,,,,,,,,,2024,kyleayers,derived_from_dates,id:695486,False
@@ -2546,7 +2546,7 @@ Pico Kohn,2023-04-01,NYY,COLL,P,L,United States,Alabama,Mississippi State,20.0,2
 Casey Saucke,2025-05-01,CHW,A,OF,R,United States,New York,Virginia,21.0,,,695565,sa3025382,,0,0.0,1,2025,5,1,,,,,,,,,,,,,,2025,caseysaucke,unknown,id:695565,False
 Cole Mathis,2024-08-01,CHC,COLL,3B,R,United States,Georgia,Charleston,20.0,2025-04-04,8.0,695573,sa3037300,Dr. Stephen Gryzlo,0,0.0,1,2024,8,1,,,,,4/4/2025,,,,,,,,,2024,colemathis,reported,id:695573,False
 Brayden Jones,2025-05-01,TB,COLL,P,R,United States,Mississippi,Mississippi,23.0,2026-06-19,14.0,695584,sa3034850,,0,0.0,1,2025,5,1,,,,,6/19/2026,,,,,,,,,2025,braydenjones,reported,id:695584,False
-Gage Jump,2022-01-01,OAK,COLL,P,L,United States,California,"LSU, UCLA",19.0,,,695611,35418,,0,0.0,1,2022,1,1,,,,,4/4/2025,,,,,,,,,2022,gagejump,unknown,id:695611,False
+Gage Jump,2022-01-01,OAK,COLL,P,L,United States,California,"LSU, UCLA",19.0,4025-04-04,24038.570841889115,695611,35418,,0,0.0,1,2022,1,1,,,,,4/4/2025,,,,,,,,,2022,gagejump,derived_from_dates,id:695611,True
 Drew Gray,2022-01-01,CHC,RK,P,L,United States,Florida,,19.0,2023-06-06,17.117043121149898,695645,sa3017964,,0,0.0,1,2022,1,1,,,,,6/6/2023,,,,,,,,,2022,drewgray,derived_from_dates,id:695645,False
 Luke Holman,2025-04-01,CIN,A,P,R,United States,Pennsylvania,"LSU, Alabama",22.0,,,695705,sa3034003,,0,0.0,1,2025,4,1,,,,,6/30/2026,,,,,,,,,2025,lukeholman,unknown,id:695705,False
 Daylen Lile,2022-03-01,WAS,RK,DH,R,United States,Kentucky,,19.0,2023-04-07,13.0,695734,sa3017698,,0,0.0,1,2022,3,1,,,,,4/7/2023,,,,,,,,,2022,daylenlile,reported,id:695734,False
